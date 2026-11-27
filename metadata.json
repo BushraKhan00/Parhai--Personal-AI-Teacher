@@ -1,0 +1,6 @@
+{
+  "name": "Parhai — Personal AI Teacher",
+  "description": "An AI study assistant that converts PDFs and lecture notes into short summaries, Simple English and Roman Urdu explanations, interactive MCQ quizzes, and grounded Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
